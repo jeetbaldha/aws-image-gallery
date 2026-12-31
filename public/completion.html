@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An AWS EC2 and S3 image gallery portfolio project.">
+<title>Cloud Canvas | AWS Image Gallery</title>
+<link rel="stylesheet" href="/style.css"><script src="/gallery.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">◈</span> Cloud<span>Canvas</span></a><span class="status" id="mode" aria-live="polite">Connecting…</span></header>
+<main>
+<section class="hero"><p class="eyebrow">CLOUD COMPUTING / PORTFOLIO PROJECT</p><h1>Images, delivered<br>from the <em>cloud.</em></h1><p class="intro">A lightweight Node.js and Express gallery designed for AWS EC2 and Amazon S3. Select an image to explore it.</p><div class="tags"><span>Node.js</span><span>Express</span><span>Amazon EC2</span><span>Amazon S3</span></div></section>
+<section class="gallery-section" aria-labelledby="collection"><div class="section-heading"><div><p class="eyebrow">01 / CURATED COLLECTION</p><h2 id="collection">The gallery</h2></div><span id="count" class="count">Loading…</span></div><p id="message" role="status"></p><div class="gallery" id="gallery"></div></section>
+<section class="completion"><div class="medal" aria-hidden="true">✓</div><div><p class="eyebrow">PROJECT MILESTONE</p><h2>Congratulations, Jeet Baldha!</h2><p>Your gallery application is ready to explore. The connection badge above identifies whether this instance is using local assets or S3 URLs.</p></div></section>
+</main>
+<footer><span>Cloud Canvas · Jeet Baldha</span><span>EC2-ready application · S3-configurable storage</span></footer>
+<dialog id="lightbox"><button id="close" aria-label="Close image">×</button><figure><img id="large" alt=""><figcaption id="caption"></figcaption></figure></dialog>
+<noscript>Enable JavaScript to browse the gallery.</noscript>
+</body></html>

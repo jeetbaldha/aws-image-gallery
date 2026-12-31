@@ -1,0 +1,21 @@
+{
+  "name": "aws-image-gallery-portfolio",
+  "version": "1.0.0",
+  "description": "An EC2-ready Express gallery with configurable S3 image URLs",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": "true",
+  "engines": {
+    "node": ">=22"
+  }
+}

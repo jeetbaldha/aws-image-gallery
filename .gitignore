@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.csv
+credentials*
+.aws/
+*.log
+.DS_Store
